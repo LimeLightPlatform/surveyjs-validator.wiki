@@ -1,1 +1,1 @@
-Welcome to the surveyjs-validator wiki!
+This currently serves as a place to document the possible error conditions when using this utility.
