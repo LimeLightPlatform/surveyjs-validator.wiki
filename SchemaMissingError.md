@@ -14,9 +14,11 @@ A valid request example can be found here:
 https://github.com/LimeLightPlatform/surveyjs-validator/wiki/Valid-Request-Example
 
 
-# Error Details
+# Error Example
 ```
-type: "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/SchemaMissingError"
-title: "Schema Missing"
-detail: "Request payload must contain `schema`, a SurveyJS schema"
+{
+  "type": "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/SchemaMissingError",
+  "title": "Schema Missing",
+  "detail": "Request payload must contain `schema`, a SurveyJS schema"
+}
 ```
