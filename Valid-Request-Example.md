@@ -1,4 +1,6 @@
 Here's an example of a valid request body for a simple form:
+
+`POST /`
 ```json
 {
   "schema": {
