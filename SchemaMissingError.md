@@ -3,41 +3,15 @@ To validate a SurveyJS form submission a SurveyJS Schema is required. Provide th
 
 ```json
 {
-    "schema": { }
+    "schema": {...},
+    "data": {...}
 }
 ```
 
 _Only the pages portion of the schema is required._
 
-Example:
-```json
-{
-  "schema": {
-    "pages": [
-      {
-        "name": "page1",
-        "elements": [
-          {
-            "type": "text",
-            "name": "question",
-            "isRequired": true,
-            "validators": [
-              {
-                "type": "text",
-                "text": "what",
-                "minLength": 1
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "data": {
-    "question":"answer"
-  }
-}
-```
+A valid request example can be found here: 
+https://github.com/LimeLightPlatform/surveyjs-validator/wiki/Valid-Request-Example
 
 
 # Error Details
