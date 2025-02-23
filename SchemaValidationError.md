@@ -6,7 +6,7 @@ https://github.com/LimeLightPlatform/surveyjs-validator/wiki/Valid-Request-Examp
 
 
 # Error Example
-```
+```json
 {
   "type": "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/SchemaValidationError",
   "title": "Schema Validation Failed",
