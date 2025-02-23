@@ -5,7 +5,7 @@ A valid request example can be found here:
 https://github.com/LimeLightPlatform/surveyjs-validator/wiki/Valid-Request-Example
 
 
-# Error Details
+# Error Example
 ```
 {
   "type": "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/SchemaValidationError",
