@@ -12,9 +12,11 @@ A valid request example can be found here:
 https://github.com/LimeLightPlatform/surveyjs-validator/wiki/Valid-Request-Example
 
 
-# Error Details
-```
-type: "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/DataMissingError"
-title: "Data Missing"
-detail: "Request payload must contain `data`, a SurveyJS form submission"
+# Error Example
+```json
+{
+  "type": "https://github.com/LimeLightPlatform/surveyjs-validator/wiki/DataMissingError",
+  "title": "Data Missing",
+  "detail": "Request payload must contain `data`, a SurveyJS form submission"
+}
 ```
